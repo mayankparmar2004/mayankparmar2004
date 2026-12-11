@@ -1,6 +1,3 @@
-# 📊 GitHub Statistics
-
-
 
 ## 🔥 GitHub Contribution Streak
 
