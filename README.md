@@ -1,11 +1,10 @@
-## GitHub Contributions
+### 📊 GitHub Analytics
 
-<div align="center">
-  <a href="https://github.com/mayankparmar2004">
-    <img
-      src="https://streak-stats.demolab.com/?user=mayankparmar2004&theme=github-dark-blue&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&stroke=30363D&card_width=700&card_height=200&date_format=j%20M%5B%20Y%5D"
-      alt="GitHub Contributions"
-      width="75%"
-    />
-  </a>
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mayankparmar2004&show_icons=true&theme=tokyonight" height="160" alt="GitHub Stats"/>
+  <img src="https://streak-stats.demolab.com/?user=mayankparmar2004&theme=tokyonight" height="160" alt="GitHub Contribution Streak"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mayankparmar2004/mayankparmar2004/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation"/>
+</p>
