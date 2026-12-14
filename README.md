@@ -12,8 +12,8 @@
 
 <div align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=mayankparmar2004&theme=tokyo-night&hide_border=true&radius=10"
-    alt="Contribution Activity"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=mayankparmar2004&theme=github-dark&hide_border=true"
+    alt="GitHub Contribution Activity"
     width="100%"
   />
 </div>
