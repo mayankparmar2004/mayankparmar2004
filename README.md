@@ -5,11 +5,10 @@
   <img src="https://streak-stats.demolab.com/?user=mayankparmar2004&theme=tokyonight" height="160" alt="GitHub Contribution Streak"/>
 </p>
 
-
-
+<br/>
 
 <p align="center">
-🔥 Turning ideas into intelligent systems 🔥
+  🔥 Turning ideas into intelligent systems 🔥
 </p>
 
 <p align="center">
