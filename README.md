@@ -1,9 +1,8 @@
 ### 📊 GitHub Analytics
 
 <p align="center">
-  ```html
+  
 <img src="https://github-stats-extended.vercel.app/api?username=mayankparmar2004&show_icons=true&theme=tokyonight" height="160" alt="GitHub Stats"/>
-```
 
 <img src="https://streak-stats.demolab.com/?user=mayankparmar2004&theme=tokyonight" height="160" alt="GitHub Contribution Streak"/>
 
