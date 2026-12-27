@@ -2,7 +2,9 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=mayankparmar2004&show_icons=true&theme=tokyonight" height="160" alt="GitHub Stats"/>
-  <img src="https://streak-stats.demolab.com/?user=mayankparmar2004&theme=tokyonight" height="160" alt="GitHub Contribution Streak"/>
+```html
+<img src="https://github-stats-extended.vercel.app/api?username=mayankparmar2004&show_icons=true&theme=tokyonight" height="160" alt="GitHub Stats"/>
+```
 </p>
 
 <br/>
